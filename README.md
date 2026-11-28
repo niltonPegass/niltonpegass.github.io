@@ -15,8 +15,16 @@ Static personal portfolio site for Nilton Pegas (Data Scientist / Senior Data An
 ├── index.html   # Page markup
 ├── style.css    # Styles
 ├── script.js    # i18n and UI behavior
-└── img/         # Profile and badge images
+├── favicon.svg  # Site icon
+└── img/         # Profile and badge images (WebP + PNG fallback)
 ```
+
+## Accessibility & performance
+
+- Skip link, visible focus styles, and `prefers-reduced-motion` support
+- Responsive navigation with an accessible mobile menu (`aria-expanded`, Escape to close)
+- Bilingual content driven by `localStorage` and browser language detection
+- Lazy-loaded WebP images with PNG fallbacks and explicit dimensions
 
 ## Local preview
 

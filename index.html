@@ -1,14 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#f7f1e8">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="canonical" href="https://niltonpegass.github.io/">
     <meta name="description"
         content="Nilton Pegas, Data Scientist e Senior Data Analyst com projetos em Machine Learning, MLOps, Python, SQL, Power BI, demand forecasting, anomaly detection e MLflow.">
     <title>Nilton Pegas | Data Scientist & Senior Data Analyst | Python · ML · MLOps</title>
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700&display=swap"
         rel="stylesheet">
@@ -17,25 +23,38 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#main" data-i18n="skipLink">Pular para o conteúdo</a>
+
     <nav class="navbar" aria-label="Navegação principal" data-i18n-attr="aria-label:navAria">
         <div class="nav-container">
-            <a href="#hero" class="logo">Nilton Pegas</a>
+            <a href="#hero" class="logo" translate="no">Nilton&nbsp;Pegas</a>
             <div class="nav-actions">
-                <ul class="nav-links">
-                    <li><a href="#about" data-i18n="navAbout">Sobre</a></li>
-                    <li><a href="#skills" data-i18n="navSkills">Competências</a></li>
-                    <li><a href="#projects" data-i18n="navProjects">Projetos</a></li>
-                    <li><a href="#contact" data-i18n="navContact">Contato</a></li>
-                </ul>
-                <div class="language-switch" aria-label="Selecionar idioma" data-i18n-attr="aria-label:languageAria">
-                    <button type="button" class="language-option" data-lang="pt">🇧🇷 PT</button>
-                    <button type="button" class="language-option active" data-lang="en">🇺🇸 EN</button>
+                <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu"
+                    aria-label="Menu" data-i18n-attr="aria-label:navToggle">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-links">
+                        <li><a href="#about" data-i18n="navAbout">Sobre</a></li>
+                        <li><a href="#skills" data-i18n="navSkills">Competências</a></li>
+                        <li><a href="#projects" data-i18n="navProjects">Projetos</a></li>
+                        <li><a href="#contact" data-i18n="navContact">Contato</a></li>
+                    </ul>
+                    <div class="language-switch" role="group" aria-label="Selecionar idioma"
+                        data-i18n-attr="aria-label:languageAria">
+                        <button type="button" class="language-option" data-lang="pt" lang="pt" aria-pressed="false"
+                            aria-label="Português"><span aria-hidden="true">🇧🇷</span> PT</button>
+                        <button type="button" class="language-option active" data-lang="en" lang="en" aria-pressed="true"
+                            aria-label="English"><span aria-hidden="true">🇺🇸</span> EN</button>
+                    </div>
                 </div>
             </div>
         </div>
     </nav>
 
-    <main>
+    <p class="visually-hidden" aria-live="polite" id="language-status"></p>
+
+    <main id="main" tabindex="-1">
         <header id="hero" class="hero-section">
             <div class="hero-content reveal">
 
@@ -52,15 +71,15 @@
                 <div class="hero-buttons">
                     <a href="https://github.com/niltonPegass" target="_blank" rel="noreferrer"
                         class="btn btn-primary">
-                        <i class="fab fa-github"></i> <span data-i18n="btnGithub">Ver GitHub</span>
+                        <i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="btnGithub">Ver GitHub</span>
                     </a>
                     <a href="https://www.linkedin.com/in/niltonpegass" target="_blank" rel="noreferrer"
                         class="btn btn-secondary">
-                        <i class="fab fa-linkedin"></i> <span data-i18n="btnLinkedin">LinkedIn</span>
+                        <i class="fab fa-linkedin" aria-hidden="true"></i> <span data-i18n="btnLinkedin">LinkedIn</span>
                     </a>
                     <a href="https://www.kaggle.com/niltonpegass" target="_blank" rel="noreferrer"
                         class="btn btn-secondary">
-                        <i class="fab fa-kaggle"></i> <span data-i18n="btnKaggle">Kaggle</span>
+                        <i class="fab fa-kaggle" aria-hidden="true"></i> <span data-i18n="btnKaggle">Kaggle</span>
                     </a>
                 </div>
             </div>
@@ -69,7 +88,7 @@
                 <div class="profile-card">
                     <span class="profile-label" data-i18n="focusLabel">Ciclo completo de ML - Dos dados à
                         produção</span>
-                    <h2 data-i18n="focusTitle"></h2>
+                    <h2 data-i18n="focusTitle">Ciência de Dados End-to-End</h2>
                     <p data-i18n="focusCopy">Pipelines analíticos, modelos preditivos e automações - da exploração ao
                         deploy: EDA, feature engineering, modelagem supervisionada, validação, MLOps e automação com
                         Python, SQL, MLflow e Docker.</p>
@@ -120,8 +139,12 @@
                     </ul>
                 </article>
                 <article class="about-card credential-card">
-                    <img src="img/coursera-google-career-data-analytics-badge.png"
-                        alt="Emblema Google Advanced Data Analytics" data-i18n-attr="alt:googleBadgeAlt">
+                    <picture>
+                        <source srcset="img/coursera-google-career-data-analytics-badge.webp" type="image/webp">
+                        <img src="img/coursera-google-career-data-analytics-badge.png" width="248" height="248"
+                            loading="lazy" decoding="async" alt="Emblema Google Advanced Data Analytics"
+                            data-i18n-attr="alt:googleBadgeAlt">
+                    </picture>
                     <div>
                         <h3 data-i18n="credentialsTitle">Credenciais</h3>
                         <p data-i18n="credentialsCopy">Google Advanced Data Analytics por Coursera - ML Zoomcamp e
@@ -138,37 +161,37 @@
             </div>
             <div class="skills-grid reveal">
                 <div class="skill-card">
-                    <i class="fas fa-chart-line"></i>
+                    <i class="fas fa-chart-line" aria-hidden="true"></i>
                     <h3 data-i18n="skillBiTitle">Dados & BI</h3>
                     <p data-i18n="skillBiCopy">Power BI · Tableau · Excel · Análise Exploratória · Indicadores ·
                         Storytelling com Dados</p>
                 </div>
                 <div class="skill-card">
-                    <i class="fas fa-database"></i>
+                    <i class="fas fa-database" aria-hidden="true"></i>
                     <h3 data-i18n="skillPythonTitle">Python & SQL</h3>
                     <p data-i18n="skillPythonCopy">Pandas · NumPy · Scikit-learn · MySQL · Oracle · ETL · Automação de
                         Rotinas</p>
                 </div>
                 <div class="skill-card">
-                    <i class="fas fa-brain"></i>
+                    <i class="fas fa-brain" aria-hidden="true"></i>
                     <h3 data-i18n="skillMlTitle">Machine Learning</h3>
                     <p data-i18n="skillMlCopy">Regressão · Classificação · Clusterização · Detecção de Anomalias ·
                         Previsão de Demanda · XGBoost · Tuning · Validação Cruzada</p>
                 </div>
                 <div class="skill-card">
-                    <i class="fas fa-calculator"></i>
+                    <i class="fas fa-calculator" aria-hidden="true"></i>
                     <h3 data-i18n="skillStatsTitle">Estatística</h3>
                     <p data-i18n="skillStatsCopy">Modelagem Estatística · Testes de Hipótese · Teste A/B · Regressão ·
                         Correlação · Inferência</p>
                 </div>
                 <div class="skill-card">
-                    <i class="fas fa-cubes"></i>
+                    <i class="fas fa-cubes" aria-hidden="true"></i>
                     <h3 data-i18n="skillMlEngTitle">Engenharia de ML & MLOps</h3>
                     <p data-i18n="skillMlEngCopy">MLflow · Docker · FastAPI · Deploy · Serialização de Modelos ·
                         Experiment Tracking · Versionamento</p>
                 </div>
                 <div class="skill-card">
-                    <i class="fas fa-robot"></i>
+                    <i class="fas fa-robot" aria-hidden="true"></i>
                     <h3 data-i18n="skillGenAiTitle">GenAI & Automação</h3>
                     <p data-i18n="skillGenAiCopy">N8N · Ollama · RAG · ChatGPT/Gemini API · Automação com LLMs ·
                         Integração de Agentes</p>
@@ -199,15 +222,15 @@
                         O projeto compara regressão logística, árvores, Random Forest e XGBoost em pipeline modularizado
                         com leitura orientada a impacto de negócio.
                     </p>
-                    <div class="project-tags">
+                    <div class="project-tags" translate="no">
                         <span>Python</span><span>Scikit-learn</span><span>XGBoost</span><span>Feature
                             Engineering</span><span>Business Impact</span>
                     </div>
                     <div class="project-links">
                         <a href="https://github.com/niltonPegass/ML_classification_HR_salifort" target="_blank"
-                            rel="noreferrer" class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                            rel="noreferrer" class="btn btn-primary"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                         <a href="https://www.kaggle.com/code/niltonpegass/hr-salifort-motors-capstone-project"
-                            target="_blank" rel="noreferrer" class="btn btn-ghost"><i class="fab fa-kaggle"></i>
+                            target="_blank" rel="noreferrer" class="btn btn-ghost"><i class="fab fa-kaggle" aria-hidden="true"></i>
                             Kaggle</a>
                     </div>
                 </article>
@@ -223,15 +246,15 @@
                         temporais, tratamento de outliers, comparação de modelos e avaliação com métricas alinhadas à
                         tomada de decisão.
                     </p>
-                    <div class="project-tags">
-                        <span>Python</span><span>Regressão</span><span>Feature
+                    <div class="project-tags" translate="no">
+                        <span>Python</span><span data-i18n="tagRegression">Regressão</span><span>Feature
                             Engineering</span><span>Statsmodels</span><span>Business Impact</span>
                     </div>
                     <div class="project-links">
                         <a href="https://github.com/niltonPegass/ML_regression_Yellow_Taxi" target="_blank"
-                            rel="noreferrer" class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                            rel="noreferrer" class="btn btn-primary"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                         <a href="https://www.kaggle.com/code/niltonpegass/yellow-taxi-regression-fare-predict"
-                            target="_blank" rel="noreferrer" class="btn btn-ghost"><i class="fab fa-kaggle"></i>
+                            target="_blank" rel="noreferrer" class="btn btn-ghost"><i class="fab fa-kaggle" aria-hidden="true"></i>
                             Kaggle</a>
                     </div>
                 </article>
@@ -246,12 +269,12 @@
                         preparação tabular com pandas e dashboard em Power BI para analisar despesas com viagens e
                         diárias, reforçando transparência e monitoramento de recursos públicos.
                     </p>
-                    <div class="project-tags">
+                    <div class="project-tags" translate="no">
                         <span>Python</span><span>BeautifulSoup</span><span>Pandas</span><span>Power BI</span>
                     </div>
                     <div class="project-links">
                         <a href="https://github.com/niltonPegass/web_scraping" target="_blank" rel="noreferrer"
-                            class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                            class="btn btn-primary"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                     </div>
                 </article>
 
@@ -265,12 +288,12 @@
                         avaliação e operacionalização de modelos. O repositório organiza práticas com MLflow, experiment
                         tracking e deploy para transformar modelos em entregas reprodutíveis além do notebook.
                     </p>
-                    <div class="project-tags">
+                    <div class="project-tags" translate="no">
                         <span>MLflow</span><span>Experiment Tracking</span><span>Deploy</span><span>MLOps</span>
                     </div>
                     <div class="project-links">
                         <a href="https://github.com/niltonPegass/MLOps_zoomcamp" target="_blank" rel="noreferrer"
-                            class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                            class="btn btn-primary"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                     </div>
                 </article>
 
@@ -284,13 +307,13 @@
                         classificação, métricas, árvores, XGBoost, deep learning e entrega de modelos. Inclui práticas
                         com Docker, FastAPI, deploy, APIs e organização de código para produção.
                     </p>
-                    <div class="project-tags">
+                    <div class="project-tags" translate="no">
                         <span>ML Engineering</span><span>Docker</span><span>FastAPI</span><span>Deploy</span><span>Deep
                             Learning</span>
                     </div>
                     <div class="project-links">
                         <a href="https://github.com/niltonPegass/ML_zoomcamp" target="_blank" rel="noreferrer"
-                            class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                            class="btn btn-primary"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                     </div>
                 </article>
 
@@ -304,12 +327,12 @@
                         fundamentos de bancos de dados. Demonstra consistência de estudo, resolução de problemas e
                         organização de entregas em trilhas intensivas.
                     </p>
-                    <div class="project-tags">
+                    <div class="project-tags" translate="no">
                         <span>Python</span><span>SQL</span><span>ETL</span><span>Database</span>
                     </div>
                     <div class="project-links">
                         <a href="https://github.com/niltonPegass/DIO_challenges" target="_blank" rel="noreferrer"
-                            class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                            class="btn btn-primary"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                     </div>
                 </article>
             </div>
@@ -322,7 +345,7 @@
                 <a href="https://github.com/niltonPegass?tab=repositories" target="_blank" rel="noreferrer"
                     class="btn btn-secondary">
                     <span data-i18n="moreProjectsButton">Ver todos os repositórios</span> <i
-                        class="fas fa-arrow-right"></i>
+                        class="fas fa-arrow-right" aria-hidden="true"></i>
                 </a>
             </div>
         </section>
@@ -338,16 +361,20 @@
                     <p data-i18n="contactCopy">Acesse meus perfis para avaliar projetos, notebooks e histórico profissional.</p>
                     <div class="social-links">
                         <a href="https://github.com/niltonPegass" target="_blank" rel="noreferrer"
-                            aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
                         <a href="https://www.linkedin.com/in/niltonpegass" target="_blank" rel="noreferrer"
-                            aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
                         <a href="https://www.kaggle.com/niltonpegass" target="_blank" rel="noreferrer" aria-label="Kaggle"><i
-                                class="fab fa-kaggle"></i></a>
-                        <a href="mailto:niltonm.pegas@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                                class="fab fa-kaggle" aria-hidden="true"></i></a>
+                        <a href="mailto:niltonm.pegas@gmail.com" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
                     </div>
                 </div>
-                <img class="footer-photo" src="img/profile-pic-dark-circle.png" alt="Foto de perfil de Nilton Pegas"
-                    data-i18n-attr="alt:profilePhotoAlt">
+                <picture>
+                    <source srcset="img/profile-pic-dark-circle.webp" type="image/webp">
+                    <img class="footer-photo" src="img/profile-pic-dark-circle.png" width="300" height="300"
+                        loading="lazy" decoding="async" alt="Foto de perfil de Nilton Pegas"
+                        data-i18n-attr="alt:profilePhotoAlt">
+                </picture>
             </div>
             <p class="copyright" data-i18n="copyright">© 2026 Nilton Pegas. Data Scientist & Senior Data Analyst |
                 Python · ML · MLOps · BI</p>

@@ -2,11 +2,35 @@ const navbar = document.querySelector('.navbar');
 const revealElements = document.querySelectorAll('.reveal');
 const languageButtons = document.querySelectorAll('[data-lang]');
 const metaDescription = document.querySelector('meta[name="description"]');
+const languageStatus = document.getElementById('language-status');
+const navToggle = document.querySelector('.nav-toggle');
+const navToggleIcon = navToggle ? navToggle.querySelector('i') : null;
+const navMenu = document.getElementById('nav-menu');
+
+const storage = {
+    get(key) {
+        try {
+            return window.localStorage.getItem(key);
+        } catch {
+            return null;
+        }
+    },
+    set(key, value) {
+        try {
+            window.localStorage.setItem(key, value);
+        } catch {
+            /* Storage unavailable (private mode, blocked cookies). */
+        }
+    }
+};
 
 const translations = {
     pt: {
         pageTitle: 'Nilton Pegas | Data Scientist & Senior Data Analyst | Python · ML · MLOps',
         metaDescription: 'Nilton Pegas, Data Scientist e Senior Data Analyst com projetos em Machine Learning, MLOps, Python, SQL, Power BI, demand forecasting, anomaly detection e MLflow.',
+        skipLink: 'Pular para o conteúdo',
+        navToggle: 'Menu',
+        languageChanged: 'Idioma alterado para português.',
         navAria: 'Navegação principal',
         languageAria: 'Selecionar idioma',
         profilePhotoAlt: 'Foto de perfil de Nilton Pegas',
@@ -60,6 +84,7 @@ const translations = {
         projectChurnCopy: 'Modelo supervisionado para prever risco de desligamento na Salifort Motors, conectando satisfação, desempenho, tempo de casa, carga de projetos e horas mensais a decisões de retenção. O projeto compara regressão logística, árvores, Random Forest e XGBoost em pipeline modularizado com leitura orientada a impacto de negócio.',
         projectTaxiType: 'Regressão · Mobilidade Urbana',
         projectTaxiTitle: 'Google Advanced Analytics: Previsão de Tarifa de Táxi',
+        tagRegression: 'Regressão',
         projectTaxiCopy: 'Projeto de regressão para estimar o valor de corridas Yellow Taxi em Nova York a partir de distância, duração, horário, rota e características operacionais. Inclui engenharia de atributos temporais, tratamento de outliers, comparação de modelos e avaliação com métricas alinhadas à tomada de decisão.',
         projectScrapingType: 'Web Scraping · Dados Públicos',
         projectScrapingTitle: 'Gastos Públicos: Web Scraping e Power BI',
@@ -84,6 +109,9 @@ const translations = {
     en: {
         pageTitle: 'Nilton Pegas | Data Scientist & Senior Data Analyst | Python · ML · MLOps',
         metaDescription: 'Nilton Pegas, Data Scientist and Senior Data Analyst with projects in Machine Learning, MLOps, Python, SQL, Power BI, demand forecasting, anomaly detection and MLflow.',
+        skipLink: 'Skip to content',
+        navToggle: 'Menu',
+        languageChanged: 'Language changed to English.',
         navAria: 'Main navigation',
         languageAria: 'Select language',
         profilePhotoAlt: 'Profile photo of Nilton Pegas',
@@ -137,6 +165,7 @@ const translations = {
         projectChurnCopy: 'Supervised model to predict employee attrition risk at Salifort Motors, connecting satisfaction, performance, tenure, project load and monthly hours to retention decisions. The project compares logistic regression, trees, Random Forest and XGBoost in a modular pipeline with a business impact perspective.',
         projectTaxiType: 'Regression · Urban Mobility',
         projectTaxiTitle: 'Google Advanced Analytics: Taxi Fare Prediction',
+        tagRegression: 'Regression',
         projectTaxiCopy: 'Regression project to estimate New York Yellow Taxi fares using distance, duration, time, route and operational characteristics. Includes temporal feature engineering, outlier handling, model comparison and evaluation with metrics aligned to decision-making.',
         projectScrapingType: 'Web Scraping · Public Data',
         projectScrapingTitle: 'Public Expenses: Web Scraping and Power BI',
@@ -160,7 +189,7 @@ const translations = {
     }
 };
 
-function applyLanguage(language) {
+function applyLanguage(language, options = {}) {
     const dictionary = translations[language] || translations.pt;
 
     document.documentElement.lang = language === 'en' ? 'en' : 'pt-BR';
@@ -189,19 +218,74 @@ function applyLanguage(language) {
     });
 
     languageButtons.forEach((button) => {
-        button.classList.toggle('active', button.dataset.lang === language);
+        const isActive = button.dataset.lang === language;
+        button.classList.toggle('active', isActive);
+        button.setAttribute('aria-pressed', String(isActive));
     });
 
-    localStorage.setItem('portfolioLanguage', language);
+    if (options.announce) {
+        storage.set('portfolioLanguage', language);
+
+        if (languageStatus) {
+            languageStatus.textContent = dictionary.languageChanged;
+        }
+    }
 }
 
-const preferredLanguage = localStorage.getItem('portfolioLanguage') || 'en';
+const browserLanguage = (navigator.languages?.[0] || navigator.language || 'en')
+    .toLowerCase()
+    .startsWith('pt') ? 'pt' : 'en';
+const preferredLanguage = storage.get('portfolioLanguage') || browserLanguage;
 
 applyLanguage(preferredLanguage);
 
 languageButtons.forEach((button) => {
-    button.addEventListener('click', () => applyLanguage(button.dataset.lang));
+    button.addEventListener('click', () => applyLanguage(button.dataset.lang, { announce: true }));
 });
+
+if (navToggle && navMenu) {
+    const closeMenu = () => {
+        navMenu.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+
+        if (navToggleIcon) {
+            navToggleIcon.classList.add('fa-bars');
+            navToggleIcon.classList.remove('fa-xmark');
+        }
+    };
+
+    navToggle.addEventListener('click', () => {
+        const isOpen = navMenu.classList.toggle('open');
+        navToggle.setAttribute('aria-expanded', String(isOpen));
+
+        if (navToggleIcon) {
+            navToggleIcon.classList.toggle('fa-bars', !isOpen);
+            navToggleIcon.classList.toggle('fa-xmark', isOpen);
+        }
+    });
+
+    navMenu.querySelectorAll('.nav-links a').forEach((link) => {
+        link.addEventListener('click', closeMenu);
+    });
+
+    document.addEventListener('click', (event) => {
+        if (!navMenu.classList.contains('open')) return;
+        if (navMenu.contains(event.target) || navToggle.contains(event.target)) return;
+
+        closeMenu();
+    });
+
+    document.addEventListener('keydown', (event) => {
+        if (event.key !== 'Escape' || !navMenu.classList.contains('open')) return;
+
+        closeMenu();
+        navToggle.focus();
+    });
+
+    window.addEventListener('resize', () => {
+        if (window.innerWidth > 820) closeMenu();
+    });
+}
 
 window.addEventListener('scroll', () => {
     if (!navbar) return;
@@ -211,7 +295,7 @@ window.addEventListener('scroll', () => {
     } else {
         navbar.classList.remove('scrolled');
     }
-});
+}, { passive: true });
 
 if ('IntersectionObserver' in window) {
     const revealOnScroll = new IntersectionObserver((entries, observer) => {
