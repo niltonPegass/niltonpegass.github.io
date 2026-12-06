@@ -5,8 +5,11 @@ Static personal portfolio site for Nilton Pegas (Data Scientist / Senior Data An
 ## Stack
 
 - Plain HTML, CSS, and JavaScript (no build step)
+- Dashboard-inspired light theme: slate/cobalt palette, subtle dot grid, thin-bordered cards
+- Space Grotesk headings, Inter body text, JetBrains Mono for KPIs and tags
 - Bilingual content (PT/EN) with language toggle persisted in `localStorage`
 - Responsive layout with scroll reveal animations
+- Glassmorphism on the sticky top navigation
 
 ## Structure
 
