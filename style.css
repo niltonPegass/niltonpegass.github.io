@@ -611,11 +611,47 @@ h3 {
 
 .project-card {
     display: flex;
-    min-height: 380px;
+    min-height: 420px;
     flex-direction: column;
-    padding: 28px;
     border-radius: var(--radius-lg);
+    overflow: hidden;
     transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.project-card picture {
+    display: block;
+    margin: calc(-1 * var(--radius-lg)) calc(-1 * var(--radius-lg)) 0;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    overflow: hidden;
+}
+
+.project-card img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover img {
+    transform: scale(1.03);
+}
+
+.project-card > *:not(picture) {
+    padding: 0 28px;
+}
+
+.project-card > *:not(picture):last-child {
+    padding-bottom: 28px;
+}
+
+.project-card .project-topline {
+    margin-top: 20px;
+}
+
+.project-card p {
+    flex: 1;
+    padding-right: 4px;
 }
 
 .project-card:hover {
@@ -918,9 +954,29 @@ h3 {
     .profile-card,
     .about-card,
     .skill-card,
-    .project-card,
     .repository-cta {
         padding: 20px;
+    }
+
+    .project-card {
+        min-height: 380px;
+    }
+
+    .project-card > *:not(picture) {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .project-card > *:not(picture):last-child {
+        padding-bottom: 20px;
+    }
+
+    .project-card .project-topline {
+        margin-top: 16px;
+    }
+
+    .project-card img {
+        height: 180px;
     }
 
     .metric-grid {
