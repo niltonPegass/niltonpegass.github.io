@@ -26,8 +26,8 @@ const storage = {
 
 const translations = {
     pt: {
-        pageTitle: 'Nilton Pegas | Senior Data Analyst & Data Scientist | Python · ML · MLOps',
-        metaDescription: 'Nilton Pegas, Senior Data Analyst e Data Scientist com projetos em Machine Learning, MLOps, Python, SQL, Power BI, demand forecasting, anomaly detection e MLflow.',
+        pageTitle: 'Nilton Pegas | Analista de Dados Senior & Cientista de Dados | Python · ML · MLOps',
+        metaDescription: 'Nilton Pegas, Senior Data Analyst e Data Scientist com projetos em Machine Learning, MLOps, Python, SQL, Power BI, previsão de demanda, detecção de anomalias e MLflow.',
         skipLink: 'Pular para o conteúdo',
         navToggle: 'Menu',
         languageChanged: 'Idioma alterado para português.',
