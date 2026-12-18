@@ -26,8 +26,8 @@ const storage = {
 
 const translations = {
     pt: {
-        pageTitle: 'Nilton Pegas | Data Scientist & Senior Data Analyst | Python · ML · MLOps',
-        metaDescription: 'Nilton Pegas, Data Scientist e Senior Data Analyst com projetos em Machine Learning, MLOps, Python, SQL, Power BI, demand forecasting, anomaly detection e MLflow.',
+        pageTitle: 'Nilton Pegas | Senior Data Analyst & Data Scientist | Python · ML · MLOps',
+        metaDescription: 'Nilton Pegas, Senior Data Analyst e Data Scientist com projetos em Machine Learning, MLOps, Python, SQL, Power BI, demand forecasting, anomaly detection e MLflow.',
         skipLink: 'Pular para o conteúdo',
         navToggle: 'Menu',
         languageChanged: 'Idioma alterado para português.',
@@ -40,7 +40,7 @@ const translations = {
         navSkills: 'Competências',
         navProjects: 'Projetos',
         navContact: 'Contato',
-        heroEyebrow: 'Cientista de Dados · Analista de Dados Senior · MLOps · Machine Learning',
+        heroEyebrow: 'Analista de Dados Senior · Cientista de Dados · MLOps · Machine Learning',
         heroTitle: 'Transformo dados em modelos, automações e decisões com impacto mensurável.',
         heroCopy: 'Sou Nilton Pegas, Analista e Cientista de Dados com formação em Engenharia Mecânica pela Universidade Federal Fluminense e Pós-graduação em Business Intelligence & Data Analytics. Atuo com Python, Machine Learning e MLOps, SQL e Power BI - construindo modelos, pipelines e automações aplicados a problemas reais de negócio.',
         btnGithub: 'GitHub',
@@ -104,11 +104,11 @@ const translations = {
         contactEyebrow: 'Contato',
         contactTitle: 'Vamos conversar sobre dados, machine learning e modelos aplicados a negócio?',
         contactCopy: 'Acesse meus perfis para avaliar projetos, notebooks e histórico profissional.',
-        copyright: '© 2026 Nilton Pegas. Data Scientist & Senior Data Analyst | Python · ML · MLOps · BI'
+        copyright: '© 2026 Nilton Pegas. Senior Data Analyst & Data Scientist | Python · ML · MLOps · BI'
     },
     en: {
-        pageTitle: 'Nilton Pegas | Data Scientist & Senior Data Analyst | Python · ML · MLOps',
-        metaDescription: 'Nilton Pegas, Data Scientist and Senior Data Analyst with projects in Machine Learning, MLOps, Python, SQL, Power BI, demand forecasting, anomaly detection and MLflow.',
+        pageTitle: 'Nilton Pegas | Senior Data Analyst & Data Scientist | Python · ML · MLOps',
+        metaDescription: 'Nilton Pegas, Senior Data Analyst and Data Scientist with projects in Machine Learning, MLOps, Python, SQL, Power BI, demand forecasting, anomaly detection and MLflow.',
         skipLink: 'Skip to content',
         navToggle: 'Menu',
         languageChanged: 'Language changed to English.',
@@ -121,7 +121,7 @@ const translations = {
         navSkills: 'Skills',
         navProjects: 'Projects',
         navContact: 'Contact',
-        heroEyebrow: 'Data Scientist · Senior Data Analyst · MLOps · Machine Learning',
+        heroEyebrow: 'Senior Data Analyst · Data Scientist · MLOps · Machine Learning',
         heroTitle: 'I turn data into models, automations and decisions with measurable impact.',
         heroCopy: 'I am Nilton Pegas, Data Analyst and Data Scientist with a degree in Mechanical Engineering from Universidade Federal Fluminense and a postgraduate specialization in Business Intelligence & Data Analytics. I work with Python, Machine Learning, MLOps, SQL and Power BI - building models, pipelines and automations applied to real business problems.',
         btnGithub: 'GitHub',
@@ -185,7 +185,7 @@ const translations = {
         contactEyebrow: 'Contact',
         contactTitle: 'Let’s talk about data, machine learning and business-applied models?',
         contactCopy: 'Visit my profiles to review projects, notebooks and professional background.',
-        copyright: '© 2026 Nilton Pegas. Data Scientist & Senior Data Analyst | Python · ML · MLOps · BI'
+        copyright: '© 2026 Nilton Pegas. Senior Data Analyst & Data Scientist | Python · ML · MLOps · BI'
     }
 };
 
