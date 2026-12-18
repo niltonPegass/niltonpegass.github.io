@@ -104,7 +104,7 @@ const translations = {
         contactEyebrow: 'Contato',
         contactTitle: 'Vamos conversar sobre dados, machine learning e modelos aplicados a negócio?',
         contactCopy: 'Acesse meus perfis para avaliar projetos, notebooks e histórico profissional.',
-        copyright: '© 2026 Nilton Pegas. Senior Data Analyst & Data Scientist | Python · ML · MLOps · BI'
+        copyright: '© 2026 Nilton Pegas. Analista de Dados Senior & Cientista de Dados | Python · ML · MLOps · BI'
     },
     en: {
         pageTitle: 'Nilton Pegas | Senior Data Analyst & Data Scientist | Python · ML · MLOps',
