@@ -26,6 +26,11 @@ const storage = {
 
 const translations = {
     pt: {
+        cookieText: 'Este site usa cookies de análise para entender como é visitado. Você aceita?',
+        cookieAccept: 'Aceitar',
+        cookieReject: 'Recusar',
+        cookieSettings: 'Preferências de cookies',
+        cookieAria: 'Consentimento de cookies',
         pageTitle: 'Nilton Pegas | Analista de Dados Senior & Cientista de Dados | Python · ML · MLOps',
         metaDescription: 'Nilton Pegas, Senior Data Analyst e Data Scientist com projetos em Machine Learning, MLOps, Python, SQL, Power BI, previsão de demanda, detecção de anomalias e MLflow.',
         skipLink: 'Pular para o conteúdo',
@@ -61,7 +66,7 @@ const translations = {
         educationMechanicalCopy: 'Engenharia Mecânica - Universidade Federal Fluminense',
         educationMBACopy: 'Pós‑graduação em Business Intelligence & Data Analytics - Conquer Business School',
         credentialsTitle: 'Credenciais',
-        credentialsCopy: 'Google Advanced Data Analytics por Coursera - ML Zoomcamp and MLOps Zoomcamp por DataTalks.Club.',
+        credentialsCopy: 'Google Advanced Data Analytics por Coursera - ML Zoomcamp e MLOps Zoomcamp por DataTalks.Club.',
         skillsEyebrow: 'Competências',
         skillsTitle: 'Stack orientada a análise, modelagem, automação e entrega.',
         skillBiTitle: 'Dados & BI',
@@ -107,6 +112,11 @@ const translations = {
         copyright: '© 2026 Nilton Pegas. Analista de Dados Senior & Cientista de Dados | Python · ML · MLOps · BI'
     },
     en: {
+        cookieText: 'This site uses analytics cookies to understand how it is visited. Do you accept?',
+        cookieAccept: 'Accept',
+        cookieReject: 'Decline',
+        cookieSettings: 'Cookie preferences',
+        cookieAria: 'Cookie consent',
         pageTitle: 'Nilton Pegas | Senior Data Analyst & Data Scientist | Python · ML · MLOps',
         metaDescription: 'Nilton Pegas, Senior Data Analyst and Data Scientist with projects in Machine Learning, MLOps, Python, SQL, Power BI, demand forecasting, anomaly detection and MLflow.',
         skipLink: 'Skip to content',
@@ -130,7 +140,7 @@ const translations = {
         focusLabel: 'End-to-End ML - From data to production',
         focusTitle: 'End-to-End Data Science',
         focusCopy: 'Analytical pipelines, predictive models and automations - from exploration to deployment: EDA, feature engineering, supervised modeling, validation, MLOps and automation with Python, SQL, MLflow and Docker.',
-        metricTop6: 'Python Data Analytics Bootcamp with 23,000 participants',
+        metricTop6: 'Python Data Analytics Bootcamp with more than 23,000 participants',
         metricTop17: 'Data Science with Python Bootcamp with 17,000 participants',
         metricRepos: 'Public repositories with data studies and projects',
         metricGoogle: 'Advanced Data Analytics Certificate',
@@ -139,7 +149,7 @@ const translations = {
         aboutPresentationTitle: 'Overview',
         aboutPresentationCopy: 'I work at the intersection of data analysis, data science and ML engineering. My Mechanical Engineering degree from Universidade Federal Fluminense gave me a solid analytical foundation; my postgraduate specialization in BI & Data Analytics and programs like ML Zoomcamp and MLOps Zoomcamp (DataTalksClub) expanded my technical repertoire across the full model lifecycle - from exploration to deployment. I have growing interest in GenAI, RAG and intelligent automation with LLMs, areas I have been exploring in personal projects using Ollama and N8N.',
         educationTitle: 'Education',
-        educationMechanicalCopy: 'Mechanical Engineering - Fluminense Federal University',
+        educationMechanicalCopy: 'Mechanical Engineering - Universidade Federal Fluminense',
         educationMBACopy: 'Post-graduate in Business Intelligence & Data Analytics - Conquer Business School',
         credentialsTitle: 'Credentials',
         credentialsCopy: 'Google Advanced Data Analytics from Coursera - ML Zoomcamp and MLOps Zoomcamp from DataTalks.Club.',
@@ -190,7 +200,7 @@ const translations = {
 };
 
 function applyLanguage(language, options = {}) {
-    const dictionary = translations[language] || translations.pt;
+    const dictionary = translations[language] || translations.en;
 
     document.documentElement.lang = language === 'en' ? 'en' : 'pt-BR';
     document.title = dictionary.pageTitle;
@@ -232,10 +242,7 @@ function applyLanguage(language, options = {}) {
     }
 }
 
-const browserLanguage = (navigator.languages?.[0] || navigator.language || 'en')
-    .toLowerCase()
-    .startsWith('pt') ? 'pt' : 'en';
-const preferredLanguage = storage.get('portfolioLanguage') || browserLanguage;
+const preferredLanguage = storage.get('portfolioLanguage') || 'en';
 
 applyLanguage(preferredLanguage);
 
@@ -318,5 +325,39 @@ if ('IntersectionObserver' in window) {
 window.addEventListener('load', () => {
     document.querySelectorAll('#hero .reveal').forEach((element) => {
         element.classList.add('active');
+    });
+});
+
+// Cookie consent (Google Consent Mode)
+const cookieBanner = document.getElementById('cookie-banner');
+const cookieSettings = document.getElementById('cookie-settings');
+
+if (cookieBanner) {
+    if (!storage.get('portfolioConsent')) cookieBanner.hidden = false;
+
+    cookieBanner.querySelectorAll('[data-consent]').forEach((button) => {
+        button.addEventListener('click', () => {
+            const choice = button.dataset.consent;
+            storage.set('portfolioConsent', choice);
+            window.gtag?.('consent', 'update', { analytics_storage: choice });
+            cookieBanner.hidden = true;
+        });
+    });
+
+    cookieSettings?.addEventListener('click', () => {
+        cookieBanner.hidden = false;
+    });
+}
+
+// Contact and project link clicks, sent to Google Tag Manager
+document.addEventListener('click', (event) => {
+    const link = event.target.closest('a[href^="http"], a[href^="mailto:"]');
+    if (!link) return;
+
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+        event: 'portfolio_click',
+        link_url: link.href,
+        link_section: link.closest('header, section, footer')?.id || ''
     });
 });
