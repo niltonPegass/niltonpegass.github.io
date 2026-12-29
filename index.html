@@ -75,9 +75,9 @@
                 </button>
                 <div class="nav-menu" id="nav-menu">
                     <ul class="nav-links">
-                        <li><a href="#about" data-i18n="navAbout">About</a></li>
-                        <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
                         <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+                        <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
+                        <li><a href="#about" data-i18n="navAbout">About</a></li>
                         <li><a href="#contact" data-i18n="navContact">Contact</a></li>
                     </ul>
                     <div class="language-switch" role="group" aria-label="Select language"
@@ -100,10 +100,13 @@
 
                 <p class="eyebrow" data-i18n="heroEyebrow">Senior Data Analyst · Data Scientist · MLOps · Machine Learning</p>
                 <h1 data-i18n="heroTitle">I turn data into models, automations and decisions with measurable impact.</h1>
-                <p class="hero-copy" data-i18n="heroCopy">I am Nilton Pegas, Data Analyst and Data Scientist with a degree in Mechanical Engineering from Universidade Federal Fluminense and a postgraduate specialization in Business Intelligence &amp; Data Analytics. I work with Python, Machine Learning, MLOps, SQL and Power BI - building models, pipelines and automations applied to real business problems.</p>
+                <p class="hero-copy" data-i18n="heroCopy">I am Nilton Pegas, Senior Data Analyst and Data Scientist. I build models, pipelines and automations for real business problems with Python, SQL, Power BI and MLOps.</p>
                 <div class="hero-buttons">
+                    <a href="mailto:niltonm.pegas@gmail.com" class="btn btn-primary">
+                        <i class="fas fa-envelope" aria-hidden="true"></i> <span data-i18n="btnContact">Get in touch</span>
+                    </a>
                     <a href="https://github.com/niltonPegass" target="_blank" rel="noreferrer"
-                        class="btn btn-primary">
+                        class="btn btn-secondary">
                         <i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="btnGithub">GitHub</span>
                     </a>
                     <a href="https://www.linkedin.com/in/niltonpegass" target="_blank" rel="noreferrer"
@@ -118,102 +121,16 @@
             </div>
 
             <aside class="hero-panel reveal" aria-label="Professional summary" data-i18n-attr="aria-label:heroPanelAria">
-                <div class="profile-card">
-                    <span class="profile-label" data-i18n="focusLabel">End-to-End ML - From data to production</span>
-                    <h2 data-i18n="focusTitle">End-to-End Data Science</h2>
-                    <p data-i18n="focusCopy">Analytical pipelines, predictive models and automations - from exploration to deployment: EDA, feature engineering, supervised modeling, validation, MLOps and automation with Python, SQL, MLflow and Docker.</p>
-                </div>
-                <div class="metric-grid">
-                    <div>
-                        <strong>Top 6</strong>
-                        <span data-i18n="metricTop6">Python Data Analytics Bootcamp with more than 23,000 participants</span>
-                    </div>
-                    <div>
-                        <strong>Top 17</strong>
-                        <span data-i18n="metricTop17">Data Science with Python Bootcamp with 17,000 participants</span>
-                    </div>
-                    <div>
-                        <strong>12</strong>
-                        <span data-i18n="metricRepos">Public repositories with data studies and projects</span>
-                    </div>
-                    <div>
-                        <strong>Google</strong>
-                        <span data-i18n="metricGoogle">Advanced Data Analytics Certificate</span>
-                    </div>
+                <div class="impact-card">
+                    <span class="profile-label" data-i18n="impactLabel">Business impact</span>
+                    <ul class="impact-list">
+                        <li><strong>~76%</strong><span data-i18n="impactTime">less operational time through workflow automation</span></li>
+                        <li><strong>11%+</strong><span data-i18n="impactProfit">profitability growth with competitive and margin analytics</span></li>
+                        <li><strong>4+</strong><span data-i18n="impactYears">years in Data &amp; Analytics, 12+ of professional experience</span></li>
+                    </ul>
                 </div>
             </aside>
         </header>
-
-        <section id="about" class="section about-section">
-            <div class="section-header reveal">
-                <p class="eyebrow" data-i18n="aboutEyebrow">About me</p>
-                <h2 data-i18n="aboutTitle">Senior profile in analytics, machine learning and applied automation.</h2>
-            </div>
-            <div class="about-grid reveal">
-                <article class="about-card large-card">
-                    <h3 data-i18n="aboutPresentationTitle">Overview</h3>
-                    <p data-i18n="aboutPresentationCopy">I work at the intersection of data analysis, data science and ML engineering. My Mechanical Engineering degree from Universidade Federal Fluminense gave me a solid analytical foundation; my postgraduate specialization in BI &amp; Data Analytics and programs like ML Zoomcamp and MLOps Zoomcamp (DataTalksClub) expanded my technical repertoire across the full model lifecycle - from exploration to deployment. I have growing interest in GenAI, RAG and intelligent automation with LLMs, areas I have been exploring in personal projects using Ollama and N8N.</p>
-                </article>
-                <article class="about-card">
-                    <h3 data-i18n="educationTitle">Education</h3>
-                    <ul>
-                        <li data-i18n="educationMechanicalCopy">Mechanical Engineering - Universidade Federal Fluminense</li>
-                        <li data-i18n="educationMBACopy">Post-graduate in Business Intelligence &amp; Data Analytics - Conquer Business School</li>
-                    </ul>
-                </article>
-                <article class="about-card credential-card">
-                    <picture>
-                        <source srcset="img/coursera-google-career-data-analytics-badge.webp" type="image/webp">
-                        <img src="img/coursera-google-career-data-analytics-badge.png" width="248" height="248"
-                            loading="lazy" decoding="async" alt="Google Advanced Data Analytics badge"
-                            data-i18n-attr="alt:googleBadgeAlt">
-                    </picture>
-                    <div>
-                        <h3 data-i18n="credentialsTitle">Credentials</h3>
-                        <p data-i18n="credentialsCopy">Google Advanced Data Analytics from Coursera - ML Zoomcamp and MLOps Zoomcamp from DataTalks.Club.</p>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <section id="skills" class="section skills-section">
-            <div class="section-header reveal">
-                <p class="eyebrow" data-i18n="skillsEyebrow">Skills</p>
-                <h2 data-i18n="skillsTitle">Stack focused on analysis, modeling, automation and delivery.</h2>
-            </div>
-            <div class="skills-grid reveal">
-                <div class="skill-card">
-                    <i class="fas fa-chart-line" aria-hidden="true"></i>
-                    <h3 data-i18n="skillBiTitle">Data &amp; BI</h3>
-                    <p data-i18n="skillBiCopy">Power BI · Tableau · Excel · Exploratory Analysis · KPIs · Data Storytelling</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fas fa-database" aria-hidden="true"></i>
-                    <h3 data-i18n="skillPythonTitle">Python &amp; SQL</h3>
-                    <p data-i18n="skillPythonCopy">Pandas · NumPy · Scikit-learn · MySQL · Oracle · ETL · Routine Automation</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fas fa-brain" aria-hidden="true"></i>
-                    <h3 data-i18n="skillMlTitle">Machine Learning</h3>
-                    <p data-i18n="skillMlCopy">Regression · Classification · Clustering · Anomaly Detection · Demand Forecasting · XGBoost · Tuning · Cross-Validation</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fas fa-calculator" aria-hidden="true"></i>
-                    <h3 data-i18n="skillStatsTitle">Statistics</h3>
-                    <p data-i18n="skillStatsCopy">Statistical Modeling · Hypothesis Testing · A/B Testing · Regression · Correlation · Inference</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fas fa-cubes" aria-hidden="true"></i>
-                    <h3 data-i18n="skillMlEngTitle">ML Engineering &amp; MLOps</h3>
-                    <p data-i18n="skillMlEngCopy">MLflow · Docker · FastAPI · Deploy · Model Serialization · Experiment Tracking · Versioning</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fas fa-robot" aria-hidden="true"></i>
-                    <h3 data-i18n="skillGenAiTitle">GenAI &amp; Automation</h3>
-                    <p data-i18n="skillGenAiCopy">N8N · Ollama · RAG · ChatGPT/Gemini API · LLM Automation · Agent Integration</p>
-                </div>
-            </div>
-        </section>
 
         <section id="projects" class="section projects-section">
             <div class="section-header reveal">
@@ -269,24 +186,6 @@
 
                 <article class="project-card reveal">
                     <picture>
-                        <img src="img/project-scraping.webp" width="800" height="450" alt="" loading="lazy" decoding="async">
-                    </picture>
-                    <div class="project-topline">
-                        <span class="project-type" data-i18n="projectScrapingType">Web Scraping · Public Data</span>
-                    </div>
-                    <h3 data-i18n="projectScrapingTitle">Public Expenses: Web Scraping and Power BI</h3>
-                    <p data-i18n="projectScrapingCopy">Applied project for automated collection of public data from Volta Redonda using Python, tabular preparation with pandas and a Power BI dashboard to analyze travel and per diem expenses, supporting transparency and public resource monitoring.</p>
-                    <div class="project-tags" translate="no">
-                        <span>Python</span><span>BeautifulSoup</span><span>Pandas</span><span>Power BI</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/niltonPegass/web_scraping" target="_blank" rel="noreferrer"
-                            class="btn btn-primary"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
-                    </div>
-                </article>
-
-                <article class="project-card reveal">
-                    <picture>
                         <img src="img/project-rag.webp" width="800" height="450" alt="" loading="lazy" decoding="async">
                     </picture>
                     <div class="project-topline">
@@ -299,6 +198,24 @@
                     </div>
                     <div class="project-links">
                         <a href="https://github.com/niltonPegass/rag_ollama_langchain" target="_blank" rel="noreferrer"
+                            class="btn btn-primary"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <picture>
+                        <img src="img/project-scraping.webp" width="800" height="450" alt="" loading="lazy" decoding="async">
+                    </picture>
+                    <div class="project-topline">
+                        <span class="project-type" data-i18n="projectScrapingType">Web Scraping · Public Data</span>
+                    </div>
+                    <h3 data-i18n="projectScrapingTitle">Public Expenses: Web Scraping and Power BI</h3>
+                    <p data-i18n="projectScrapingCopy">Applied project for automated collection of public data from Volta Redonda using Python, tabular preparation with pandas and a Power BI dashboard to analyze travel and per diem expenses, supporting transparency and public resource monitoring.</p>
+                    <div class="project-tags" translate="no">
+                        <span>Python</span><span>BeautifulSoup</span><span>Pandas</span><span>Power BI</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/niltonPegass/web_scraping" target="_blank" rel="noreferrer"
                             class="btn btn-primary"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                     </div>
                 </article>
@@ -351,6 +268,78 @@
                     <span data-i18n="moreProjectsButton">View all repositories</span> <i
                         class="fas fa-arrow-right" aria-hidden="true"></i>
                 </a>
+            </div>
+        </section>
+
+        <section id="skills" class="section skills-section">
+            <div class="section-header reveal">
+                <p class="eyebrow" data-i18n="skillsEyebrow">Skills</p>
+                <h2 data-i18n="skillsTitle">Stack focused on analysis, modeling, automation and delivery.</h2>
+            </div>
+            <div class="skills-grid reveal">
+                <div class="skill-card">
+                    <i class="fas fa-chart-line" aria-hidden="true"></i>
+                    <h3 data-i18n="skillBiTitle">Data &amp; BI</h3>
+                    <p data-i18n="skillBiCopy">Power BI · Tableau · Excel · Exploratory Analysis · KPIs · Data Storytelling</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database" aria-hidden="true"></i>
+                    <h3 data-i18n="skillPythonTitle">Python &amp; SQL</h3>
+                    <p data-i18n="skillPythonCopy">Pandas · NumPy · Scikit-learn · MySQL · Oracle · ETL · Routine Automation</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-brain" aria-hidden="true"></i>
+                    <h3 data-i18n="skillMlTitle">Machine Learning</h3>
+                    <p data-i18n="skillMlCopy">Regression · Classification · Clustering · Anomaly Detection · Demand Forecasting · XGBoost · Tuning · Cross-Validation</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-calculator" aria-hidden="true"></i>
+                    <h3 data-i18n="skillStatsTitle">Statistics</h3>
+                    <p data-i18n="skillStatsCopy">Statistical Modeling · Hypothesis Testing · A/B Testing · Regression · Correlation · Inference</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-cubes" aria-hidden="true"></i>
+                    <h3 data-i18n="skillMlEngTitle">ML Engineering &amp; MLOps</h3>
+                    <p data-i18n="skillMlEngCopy">MLflow · Docker · FastAPI · Deploy · Model Serialization · Experiment Tracking · Versioning</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-robot" aria-hidden="true"></i>
+                    <h3 data-i18n="skillGenAiTitle">GenAI &amp; Automation</h3>
+                    <p data-i18n="skillGenAiCopy">N8N · Ollama · RAG · ChatGPT/Gemini API · LLM Automation · Agent Integration</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about-section">
+            <div class="section-header reveal">
+                <p class="eyebrow" data-i18n="aboutEyebrow">About me</p>
+                <h2 data-i18n="aboutTitle">Senior profile in analytics, machine learning and applied automation.</h2>
+            </div>
+            <div class="about-grid reveal">
+                <article class="about-card large-card">
+                    <h3 data-i18n="aboutPresentationTitle">Overview</h3>
+                    <p data-i18n="aboutPresentationCopy">I work at the intersection of data analysis, data science and ML engineering. My Mechanical Engineering degree from Universidade Federal Fluminense gave me a solid analytical foundation; my postgraduate specialization in BI &amp; Data Analytics and programs like ML Zoomcamp and MLOps Zoomcamp (DataTalksClub) expanded my technical repertoire across the full model lifecycle - from exploration to deployment. I have growing interest in GenAI, RAG and intelligent automation with LLMs, areas I have been exploring in personal projects using Ollama and N8N.</p>
+                </article>
+                <article class="about-card">
+                    <h3 data-i18n="educationTitle">Education</h3>
+                    <ul>
+                        <li data-i18n="educationMechanicalCopy">Mechanical Engineering - Universidade Federal Fluminense</li>
+                        <li data-i18n="educationMBACopy">Post-graduate in Business Intelligence &amp; Data Analytics - Conquer Business School</li>
+                    </ul>
+                </article>
+                <article class="about-card credential-card">
+                    <picture>
+                        <source srcset="img/coursera-google-career-data-analytics-badge.webp" type="image/webp">
+                        <img src="img/coursera-google-career-data-analytics-badge.png" width="248" height="248"
+                            loading="lazy" decoding="async" alt="Google Advanced Data Analytics badge"
+                            data-i18n-attr="alt:googleBadgeAlt">
+                    </picture>
+                    <div>
+                        <h3 data-i18n="credentialsTitle">Credentials</h3>
+                        <p data-i18n="credentialsCopy">Google Advanced Data Analytics from Coursera - ML Zoomcamp and MLOps Zoomcamp from DataTalks.Club.</p>
+                        <ul class="rank-list"><li data-i18n="credTop6">Top 6 in a Python Data Analytics Bootcamp with more than 23,000 participants</li><li data-i18n="credTop17">Top 17 in a Data Science with Python Bootcamp with 17,000 participants</li></ul>
+                    </div>
+                </article>
             </div>
         </section>
     </main>

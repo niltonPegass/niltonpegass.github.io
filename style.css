@@ -443,8 +443,7 @@ h3 {
     gap: 16px;
 }
 
-.profile-card,
-.metric-grid,
+.impact-card,
 .about-card,
 .skill-card,
 .project-card,
@@ -1029,4 +1028,22 @@ h3 {
         padding-left: max(0px, env(safe-area-inset-left));
         padding-right: max(0px, env(safe-area-inset-right));
     }
+}
+
+.impact-card { padding: 30px; border-top: 2px solid var(--primary); border-radius: var(--radius-lg); }
+.impact-list { list-style: none; }
+.impact-list li { display: grid; grid-template-columns: 7rem 1fr; gap: 16px; align-items: center; padding: 18px 0; border-top: 1px solid var(--line); }
+.impact-list li:first-child { border-top: 0; }
+.impact-list strong { color: var(--primary-dark); font-family: var(--font-heading); font-size: 2rem; line-height: 1; }
+.impact-list span { color: var(--text-muted); font-size: 0.92rem; line-height: 1.45; }
+.about-card ul { padding-left: 18px; color: var(--text-muted); }
+.about-card li + li { margin-top: 8px; }
+.rank-list { margin-top: 12px; font-size: 0.9rem; }
+.hero-section { min-height: 0; }
+h1 { font-size: clamp(2.3rem, 4.4vw, 3.6rem); }
+
+@media (max-width: 560px) {
+    .impact-card { padding: 20px; }
+    .impact-list li { grid-template-columns: 5.5rem 1fr; }
+    .impact-list strong { font-size: 1.6rem; }
 }
