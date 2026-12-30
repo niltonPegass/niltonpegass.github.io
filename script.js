@@ -27,7 +27,7 @@ const storage = {
 const translations = {
     pt: {
         heroCopy: "Sou Nilton Pegas, Analista de Dados Sênior e Cientista de Dados. Construo modelos, pipelines e automações para problemas reais de negócio com Python, SQL, Power BI e MLOps.",
-        btnContact: "Fale comigo",
+        btnContact: "Fale comigo - WhatsApp",
         impactLabel: "Impacto no negócio",
         impactTime: "de redução no tempo operacional com automação de processos",
         impactProfit: "de ganho em lucratividade com análises competitivas e de margem",
@@ -114,7 +114,7 @@ const translations = {
     },
     en: {
         heroCopy: "I am Nilton Pegas, Senior Data Analyst and Data Scientist. I build models, pipelines and automations for real business problems with Python, SQL, Power BI and MLOps.",
-        btnContact: "Get in touch",
+        btnContact: "Get in touch - WhatsApp",
         impactLabel: "Business impact",
         impactTime: "less operational time through workflow automation",
         impactProfit: "profitability growth with competitive and margin analytics",
