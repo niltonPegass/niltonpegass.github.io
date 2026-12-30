@@ -1047,3 +1047,13 @@ h1 { font-size: clamp(2.3rem, 4.4vw, 3.6rem); }
     .impact-list li { grid-template-columns: 5.5rem 1fr; }
     .impact-list strong { font-size: 1.6rem; }
 }
+
+.btn-whatsapp { background: #15803d; color: #ffffff; }
+.btn-whatsapp:hover { background: #166534; }
+.social-links a.whatsapp-link { background: #15803d; border-color: #22c55e; color: #ffffff; }
+.social-links a.whatsapp-link:hover { background: #166534; }
+
+@media (max-width: 560px) {
+    .hero-buttons { display: grid; grid-template-columns: 1fr 1fr; }
+    .hero-buttons .btn { padding-left: 8px; padding-right: 8px; }
+}

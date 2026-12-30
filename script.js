@@ -33,8 +33,8 @@ const translations = {
         impactProfit: "de ganho em lucratividade com análises competitivas e de margem",
         impactYearshead: "4+ Anos",
         impactYears: "em Dados e Analytics, 12+ de experiência profissional",
-        credTop6: "Top 6 em um Bootcamp de Análise de Dados com Python com mais de 23.000 participantes",
-        credTop17: "Top 17 em um Bootcamp de Data Science com Python com 17.000 participantes",
+        credTop6: "<strong>Top 6 em um Bootcamp de Análise de Dados com Python</strong> com mais de 23.000 participantes",
+        credTop17: "<strong>Top 17 em um Bootcamp de Data Science com Python</strong> com 17.000 participantes",
         cookieText: 'Este site usa cookies de análise para entender como é visitado. Você aceita?',
         cookieAccept: 'Aceitar',
         cookieReject: 'Recusar',
@@ -64,10 +64,10 @@ const translations = {
         aboutPresentationTitle: 'Apresentação',
         aboutPresentationCopy: 'Trabalho na interseção entre análise de dados, ciência de dados e engenharia de ML. Minha formação em Engenharia Mecânica pela Universidade Federal Fluminense me deu base analítica sólida; a pós-graduação em BI & Data Analytics e trilhas como ML Zoomcamp e MLOps Zoomcamp (DataTalksClub) ampliaram meu repertório técnico para o ciclo completo de modelos - da exploração ao deploy. Tenho interesse crescente em GenAI, RAG e automação inteligente com LLMs, áreas que venho explorando em projetos próprios com Ollama e N8N.',
         educationTitle: 'Formação',
-        educationMechanicalCopy: 'Engenharia Mecânica - Universidade Federal Fluminense',
-        educationMBACopy: 'Pós‑graduação em Business Intelligence & Data Analytics - Conquer Business School',
+        educationMechanicalCopy: '<strong>Engenharia Mecânica</strong> - Universidade Federal Fluminense',
+        educationMBACopy: '<strong>Pós‑graduação em Business Intelligence & Data Analytics</strong> - Conquer Business School',
         credentialsTitle: 'Credenciais',
-        credentialsCopy: 'Google Advanced Data Analytics por Coursera - ML Zoomcamp e MLOps Zoomcamp por DataTalks.Club.',
+        credentialsCopy: '<strong>Google Advanced Data Analytics por Coursera</strong> - ML Zoomcamp e MLOps Zoomcamp por DataTalks.Club.',
         skillsEyebrow: 'Competências',
         skillsTitle: 'Stack orientada a análise, modelagem, automação e entrega.',
         skillBiTitle: 'Dados & BI',
@@ -120,8 +120,8 @@ const translations = {
         impactProfit: "profitability growth with competitive and margin analytics",
         impactYearshead: "4+ Years",
         impactYears: "in Data & Analytics, 12+ of professional experience",
-        credTop6: "Top 6 in a Python Data Analytics Bootcamp with more than 23,000 participants",
-        credTop17: "Top 17 in a Data Science with Python Bootcamp with 17,000 participants",
+        credTop6: "<strong>Top 6 in a Python Data Analytics Bootcamp</strong> with more than 23,000 participants",
+        credTop17: "<strong>Top 17 in a Data Science with Python Bootcamp</strong> with 17,000 participants",
         cookieText: 'This site uses analytics cookies to understand how it is visited. Do you accept?',
         cookieAccept: 'Accept',
         cookieReject: 'Decline',
@@ -151,10 +151,10 @@ const translations = {
         aboutPresentationTitle: 'Overview',
         aboutPresentationCopy: 'I work at the intersection of data analysis, data science and ML engineering. My Mechanical Engineering degree from Universidade Federal Fluminense gave me a solid analytical foundation; my postgraduate specialization in BI & Data Analytics and programs like ML Zoomcamp and MLOps Zoomcamp (DataTalksClub) expanded my technical repertoire across the full model lifecycle - from exploration to deployment. I have growing interest in GenAI, RAG and intelligent automation with LLMs, areas I have been exploring in personal projects using Ollama and N8N.',
         educationTitle: 'Education',
-        educationMechanicalCopy: 'Mechanical Engineering - Universidade Federal Fluminense',
-        educationMBACopy: 'Post-graduate in Business Intelligence & Data Analytics - Conquer Business School',
+        educationMechanicalCopy: '<strong>Mechanical Engineering</strong> - Universidade Federal Fluminense',
+        educationMBACopy: '<strong>Post-graduate in Business Intelligence & Data Analytics</strong> - Conquer Business School',
         credentialsTitle: 'Credentials',
-        credentialsCopy: 'Google Advanced Data Analytics from Coursera - ML Zoomcamp and MLOps Zoomcamp from DataTalks.Club.',
+        credentialsCopy: '<strong>Google Advanced Data Analytics from Coursera</strong> - ML Zoomcamp and MLOps Zoomcamp from DataTalks.Club.',
         skillsEyebrow: 'Skills',
         skillsTitle: 'Stack focused on analysis, modeling, automation and delivery.',
         skillBiTitle: 'Data & BI',
@@ -215,7 +215,7 @@ function applyLanguage(language, options = {}) {
         const key = element.dataset.i18n;
 
         if (dictionary[key]) {
-            element.textContent = dictionary[key];
+            element[element.hasAttribute('data-i18n-html') ? 'innerHTML' : 'textContent'] = dictionary[key];
         }
     });
 
@@ -363,3 +363,10 @@ document.addEventListener('click', (event) => {
         link_section: link.closest('header, section, footer')?.id || ''
     });
 });
+
+// On desktop, open WhatsApp Web directly; phones keep wa.me, which opens the app
+if (!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) {
+    document.querySelectorAll('a[href^="https://wa.me/"]').forEach((link) => {
+        link.href = `https://web.whatsapp.com/send?phone=${link.pathname.slice(1)}`;
+    });
+}
