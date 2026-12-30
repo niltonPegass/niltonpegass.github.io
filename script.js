@@ -31,7 +31,7 @@ const translations = {
         impactLabel: "Impacto no negócio",
         impactTime: "de redução no tempo operacional com automação de processos",
         impactProfit: "de ganho em lucratividade com análises competitivas e de margem",
-        impactYears: "anos em Dados e Analytics, 12+ de experiência profissional",
+        impactYears: "em Dados e Analytics, 12+ de experiência profissional",
         credTop6: "Top 6 em um Bootcamp de Análise de Dados com Python com mais de 23.000 participantes",
         credTop17: "Top 17 em um Bootcamp de Data Science com Python com 17.000 participantes",
         cookieText: 'Este site usa cookies de análise para entender como é visitado. Você aceita?',
