@@ -304,6 +304,10 @@ h3 {
     background: rgba(255, 255, 255, 0.7);
 }
 
+.language-option span {
+    font-size: 1.3em;
+}
+
 .language-option {
     display: inline-flex;
     align-items: center;
