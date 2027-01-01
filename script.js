@@ -26,6 +26,7 @@ const storage = {
 
 const translations = {
     pt: {
+        impactAlso: "Atuação também em previsão de demanda, detecção de anomalias, segmentação de clientes e otimização de processos comerciais.",
         themeDark: "Tema escuro",
         themeLight: "Tema claro",
         themeAria: "Selecionar tema",
@@ -116,6 +117,7 @@ const translations = {
         copyright: '© 2026 Nilton Pegas. Analista de Dados Senior & Cientista de Dados | Python · ML · MLOps · BI'
     },
     en: {
+        impactAlso: "Also delivering demand forecasting, anomaly detection, customer segmentation and commercial process optimization.",
         themeDark: "Dark theme",
         themeLight: "Light theme",
         themeAria: "Select theme",

@@ -1087,3 +1087,46 @@ html[data-theme="dark"] .project-card.featured { background: var(--surface); }
 html[data-theme="dark"] .repository-cta { background: var(--surface); }
 html[data-theme="dark"] .skill-card p, html[data-theme="dark"] .about-card li { color: var(--text-muted); }
 html[data-theme="dark"] .project-tags span { color: var(--text); background: var(--surface-muted); }
+
+/* Theme and language selectors */
+.nav-actions { display: flex; align-items: center; gap: 10px; }
+.language-option { height: 38px; }
+.theme-switch .language-option { min-width: 62px; justify-content: center; font-size: 0.85rem; }
+.theme-switch .language-option.active { color: var(--text); background: var(--surface-muted); border-color: transparent; }
+
+/* Compact impact card */
+.impact-card { padding: 22px; }
+.impact-list li { grid-template-columns: 6.5rem 1fr; gap: 12px; padding: 12px 0; }
+.impact-list strong { font-size: 1.6rem; white-space: nowrap; }
+.impact-also { margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--text-muted); font-size: 0.86rem; line-height: 1.5; }
+
+@media (min-width: 1025px) {
+    .hero-section { grid-template-columns: minmax(0, 1.6fr) minmax(300px, 0.65fr); }
+}
+
+@media (min-width: 561px) and (max-width: 1024px) {
+    .impact-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .impact-list li { display: block; border-top: 0; }
+    .impact-list strong { display: block; margin-bottom: 6px; }
+}
+
+@media (max-width: 820px) {
+    .nav-actions .theme-switch { order: -1; }
+}
+
+@media (max-width: 560px) {
+    .theme-switch .language-option { min-width: 38px; padding: 6px; }
+}
+
+/* Language and theme selectors stay visible on small screens */
+@media (max-width: 820px) {
+    .nav-actions .language-switch { order: -1; }
+}
+
+@media (max-width: 560px) {
+    .logo { font-size: 0; }
+    .logo-mark { font-size: 0.9rem; }
+    .nav-actions { gap: 6px; }
+    .nav-actions .language-option { min-width: 38px; padding: 6px; justify-content: center; }
+    .nav-actions .language-option[data-lang] span { display: none; }
+}
