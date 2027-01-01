@@ -1,44 +1,36 @@
-# niltonpegass.github.io
+# Nilton Pegas | Data Science & Analytics Portfolio
 
-Static personal portfolio site for Nilton Pegas (Data Scientist / Senior Data Analyst).
+Portfolio of a Senior Data Analyst and Data Scientist: projects in data science, analytics and generative AI, plus business impact, core skills and credentials.
+
+**Live site:** https://niltonpegass.github.io/
+
+## Features
+
+- Bilingual content (EN by default, PT available)
+- Light and dark themes
+- Responsive layout with an accessible mobile menu
+- Direct contact through WhatsApp, e-mail and professional profiles
+- Analytics with Google Tag Manager and GA4, with cookie consent
 
 ## Stack
 
-- Plain HTML, CSS, and JavaScript (no build step)
-- Dashboard-inspired light theme: slate/cobalt palette, subtle dot grid, thin-bordered cards
-- Space Grotesk headings, Inter body text, JetBrains Mono for KPIs and tags
-- Bilingual content (PT/EN) with language toggle persisted in `localStorage`
-- Responsive layout with scroll reveal animations
-- Glassmorphism on the sticky top navigation
+Plain HTML, CSS and JavaScript, with no build step, hosted on GitHub Pages.
 
 ## Structure
 
 ```text
 .
-├── index.html   # Page markup
-├── style.css    # Styles
-├── script.js    # i18n and UI behavior
-├── favicon.svg  # Site icon
-└── img/         # Profile and badge images (WebP + PNG fallback)
+├── index.html    # Page markup and meta tags
+├── style.css     # Light and dark styles
+├── script.js     # Translations, theme, consent and UI behavior
+├── favicon.svg   # Site icon
+└── img/          # Profile, project and badge images
 ```
 
-## Accessibility & performance
-
-- Skip link, visible focus styles, and `prefers-reduced-motion` support
-- Responsive navigation with an accessible mobile menu (`aria-expanded`, Escape to close)
-- Bilingual content driven by `localStorage` and browser language detection
-- Lazy-loaded WebP images with PNG fallbacks and explicit dimensions
-
-## Local preview
-
-Open `index.html` directly in a browser, or serve the folder with a simple static server:
+## Run locally
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
-
-## Deployment
-
-This repository is structured as a GitHub Pages user site (`<username>.github.io`). Push the contents to the repository default branch configured for GitHub Pages.
+Then open http://localhost:8000.
