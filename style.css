@@ -1130,3 +1130,12 @@ html[data-theme="dark"] .project-tags span { color: var(--text); background: var
     .nav-actions .language-option { min-width: 38px; padding: 6px; justify-content: center; }
     .nav-actions .language-option[data-lang] span { display: none; }
 }
+
+/* Single theme toggle: only the other theme's icon is shown */
+.theme-switch .language-option.active { display: none; }
+.nav-actions .theme-switch .language-option { min-width: 36px; padding: 6px; }
+
+/* Uppercase navigation bar */
+.navbar, .navbar a, .navbar button { text-transform: uppercase; }
+
+.impact-list span strong { display: inline; margin: 0; color: var(--text); font-family: inherit; font-size: inherit; line-height: inherit; white-space: normal; }

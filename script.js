@@ -33,10 +33,10 @@ const translations = {
         heroCopy: "Analista de Dados Sênior e Cientista de Dados, construindo modelos, pipelines e automações para problemas reais de negócio com Python, SQL, Power BI e MLOps.",
         btnContact: "Fale comigo - WhatsApp",
         impactLabel: "Impacto no negócio",
-        impactTime: "de redução no tempo operacional com automação de processos",
-        impactProfit: "de ganho em lucratividade com análises competitivas e de margem",
+        impactTime: "<strong>de redução no tempo operacional</strong> com automação de processos",
+        impactProfit: "<strong>de ganho em lucratividade</strong> com análises competitivas e de margem",
         impactYearshead: "4+ Anos",
-        impactYears: "em Dados e Analytics, 12+ de experiência profissional",
+        impactYears: "<strong>em Dados e Analytics</strong>, 12+ de experiência profissional",
         credTop6: "<strong>Top 6 em um Bootcamp de Análise de Dados com Python</strong> com mais de 23.000 participantes",
         credTop17: "<strong>Top 17 em um Bootcamp de Data Science com Python</strong> com 17.000 participantes",
         cookieText: "Os cookies de análise ajudam a entender de onde vêm as visitas e os cliques, para este portfólio melhorar. Podemos contar a sua?",
@@ -124,10 +124,10 @@ const translations = {
         heroCopy: "Senior Data Analyst and Data Scientist building models, pipelines and automations for real business problems with Python, SQL, Power BI and MLOps.",
         btnContact: "Get in touch - WhatsApp",
         impactLabel: "Business impact",
-        impactTime: "less operational time through workflow automation",
-        impactProfit: "profitability growth with competitive and margin analytics",
+        impactTime: "<strong>less operational time</strong> through workflow automation",
+        impactProfit: "<strong>profitability growth</strong> with competitive and margin analytics",
         impactYearshead: "4+ Years",
-        impactYears: "in Data & Analytics, 12+ of professional experience",
+        impactYears: "<strong>in Data & Analytics</strong>, 12+ of professional experience",
         credTop6: "<strong>Top 6 in a Python Data Analytics Bootcamp</strong> with more than 23,000 participants",
         credTop17: "<strong>Top 17 in a Data Science with Python Bootcamp</strong> with 17,000 participants",
         cookieText: "Analytics cookies help show where visits and clicks come from, so this portfolio can keep improving. May we count yours?",
@@ -395,6 +395,7 @@ themeButtons.forEach((button) => {
     button.addEventListener('click', () => {
         storage.set('portfolioTheme', button.dataset.themeOption);
         applyTheme(button.dataset.themeOption);
+        document.querySelector('[data-theme-option]:not(.active)')?.focus({ preventScroll: true });
     });
 });
 
