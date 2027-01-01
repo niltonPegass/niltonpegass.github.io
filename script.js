@@ -26,7 +26,10 @@ const storage = {
 
 const translations = {
     pt: {
-        heroCopy: "Sou Nilton Pegas, Analista de Dados Sênior e Cientista de Dados. Construo modelos, pipelines e automações para problemas reais de negócio com Python, SQL, Power BI e MLOps.",
+        themeDark: "Tema escuro",
+        themeLight: "Tema claro",
+        themeAria: "Selecionar tema",
+        heroCopy: "Nilton Pegas é Analista de Dados Sênior e Cientista de Dados. Constrói modelos, pipelines e automações para problemas reais de negócio com Python, SQL, Power BI e MLOps.",
         btnContact: "Fale comigo - WhatsApp",
         impactLabel: "Impacto no negócio",
         impactTime: "de redução no tempo operacional com automação de processos",
@@ -35,7 +38,7 @@ const translations = {
         impactYears: "em Dados e Analytics, 12+ de experiência profissional",
         credTop6: "<strong>Top 6 em um Bootcamp de Análise de Dados com Python</strong> com mais de 23.000 participantes",
         credTop17: "<strong>Top 17 em um Bootcamp de Data Science com Python</strong> com 17.000 participantes",
-        cookieText: 'Este site usa cookies de análise para entender como é visitado. Você aceita?',
+        cookieText: "Os cookies de análise ajudam a entender de onde vêm as visitas e os cliques, para este portfólio melhorar. Podemos contar a sua?",
         cookieAccept: 'Aceitar',
         cookieReject: 'Recusar',
         cookieSettings: 'Preferências de cookies',
@@ -55,14 +58,14 @@ const translations = {
         navProjects: 'Projetos',
         navContact: 'Contato',
         heroEyebrow: 'Analista de Dados Senior · Cientista de Dados · MLOps · Machine Learning',
-        heroTitle: 'Transformo dados em modelos, automações e decisões com impacto mensurável.',
+        heroTitle: "Dados transformados em modelos, automações e decisões com impacto mensurável.",
         btnGithub: 'GitHub',
         btnLinkedin: 'LinkedIn',
         btnKaggle: 'Kaggle',
-        aboutEyebrow: 'Sobre mim',
+        aboutEyebrow: "Sobre Nilton",
         aboutTitle: 'Perfil senior em analytics, machine learning e automação aplicada.',
         aboutPresentationTitle: 'Apresentação',
-        aboutPresentationCopy: 'Trabalho na interseção entre análise de dados, ciência de dados e engenharia de ML. Minha formação em Engenharia Mecânica pela Universidade Federal Fluminense me deu base analítica sólida; a pós-graduação em BI & Data Analytics e trilhas como ML Zoomcamp e MLOps Zoomcamp (DataTalksClub) ampliaram meu repertório técnico para o ciclo completo de modelos - da exploração ao deploy. Tenho interesse crescente em GenAI, RAG e automação inteligente com LLMs, áreas que venho explorando em projetos próprios com Ollama e N8N.',
+        aboutPresentationCopy: "Nilton atua na interseção entre análise de dados, ciência de dados e engenharia de ML. A formação em Engenharia Mecânica pela Universidade Federal Fluminense lhe deu uma base analítica sólida; a pós-graduação em BI & Data Analytics e trilhas como ML Zoomcamp e MLOps Zoomcamp (DataTalksClub) ampliaram seu repertório técnico para o ciclo completo de modelos, da exploração ao deploy. Tem interesse crescente em GenAI, RAG e automação inteligente com LLMs, áreas que explora em projetos próprios com Ollama e N8N.",
         educationTitle: 'Formação',
         educationMechanicalCopy: '<strong>Engenharia Mecânica</strong> - Universidade Federal Fluminense',
         educationMBACopy: '<strong>Pós‑graduação em Business Intelligence & Data Analytics</strong> - Conquer Business School',
@@ -109,11 +112,14 @@ const translations = {
         moreProjectsButton: 'Ver todos os repositórios',
         contactEyebrow: 'Contato',
         contactTitle: 'Vamos conversar sobre dados, machine learning e modelos aplicados a negócio?',
-        contactCopy: 'Acesse meus perfis para avaliar projetos, notebooks e histórico profissional.',
+        contactCopy: "Conheça os perfis de Nilton para ver projetos, notebooks e trajetória profissional.",
         copyright: '© 2026 Nilton Pegas. Analista de Dados Senior & Cientista de Dados | Python · ML · MLOps · BI'
     },
     en: {
-        heroCopy: "I am Nilton Pegas, Senior Data Analyst and Data Scientist. I build models, pipelines and automations for real business problems with Python, SQL, Power BI and MLOps.",
+        themeDark: "Dark theme",
+        themeLight: "Light theme",
+        themeAria: "Select theme",
+        heroCopy: "Nilton Pegas is a Senior Data Analyst and Data Scientist who builds models, pipelines and automations for real business problems with Python, SQL, Power BI and MLOps.",
         btnContact: "Get in touch - WhatsApp",
         impactLabel: "Business impact",
         impactTime: "less operational time through workflow automation",
@@ -122,7 +128,7 @@ const translations = {
         impactYears: "in Data & Analytics, 12+ of professional experience",
         credTop6: "<strong>Top 6 in a Python Data Analytics Bootcamp</strong> with more than 23,000 participants",
         credTop17: "<strong>Top 17 in a Data Science with Python Bootcamp</strong> with 17,000 participants",
-        cookieText: 'This site uses analytics cookies to understand how it is visited. Do you accept?',
+        cookieText: "Analytics cookies help show where visits and clicks come from, so this portfolio can keep improving. May we count yours?",
         cookieAccept: 'Accept',
         cookieReject: 'Decline',
         cookieSettings: 'Cookie preferences',
@@ -142,14 +148,14 @@ const translations = {
         navProjects: 'Projects',
         navContact: 'Contact',
         heroEyebrow: 'Senior Data Analyst · Data Scientist · MLOps · Machine Learning',
-        heroTitle: 'I turn data into models, automations and decisions with measurable impact.',
+        heroTitle: "Turning data into models, automations and decisions with measurable impact.",
         btnGithub: 'GitHub',
         btnLinkedin: 'LinkedIn',
         btnKaggle: 'Kaggle',
-        aboutEyebrow: 'About me',
+        aboutEyebrow: "About Nilton",
         aboutTitle: 'Senior profile in analytics, machine learning and applied automation.',
         aboutPresentationTitle: 'Overview',
-        aboutPresentationCopy: 'I work at the intersection of data analysis, data science and ML engineering. My Mechanical Engineering degree from Universidade Federal Fluminense gave me a solid analytical foundation; my postgraduate specialization in BI & Data Analytics and programs like ML Zoomcamp and MLOps Zoomcamp (DataTalksClub) expanded my technical repertoire across the full model lifecycle - from exploration to deployment. I have growing interest in GenAI, RAG and intelligent automation with LLMs, areas I have been exploring in personal projects using Ollama and N8N.',
+        aboutPresentationCopy: "Nilton works at the intersection of data analysis, data science and ML engineering. His Mechanical Engineering degree from Universidade Federal Fluminense provides a solid analytical foundation, while his postgraduate specialization in BI & Data Analytics and programs such as ML Zoomcamp and MLOps Zoomcamp (DataTalksClub) expanded his technical repertoire across the full model lifecycle, from exploration to deployment. He has a growing interest in GenAI, RAG and intelligent automation with LLMs, which he explores in personal projects using Ollama and N8N.",
         educationTitle: 'Education',
         educationMechanicalCopy: '<strong>Mechanical Engineering</strong> - Universidade Federal Fluminense',
         educationMBACopy: '<strong>Post-graduate in Business Intelligence & Data Analytics</strong> - Conquer Business School',
@@ -196,7 +202,7 @@ const translations = {
         moreProjectsButton: 'View all repositories',
         contactEyebrow: 'Contact',
         contactTitle: 'Let’s talk about data, machine learning and business-applied models?',
-        contactCopy: 'Visit my profiles to review projects, notebooks and professional background.',
+        contactCopy: "Explore Nilton’s profiles to review projects, notebooks and professional background.",
         copyright: '© 2026 Nilton Pegas. Senior Data Analyst & Data Scientist | Python · ML · MLOps · BI'
     }
 };
@@ -370,3 +376,24 @@ if (!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) {
         link.href = `https://web.whatsapp.com/send?phone=${link.pathname.slice(1)}`;
     });
 }
+
+// Light / dark theme
+const themeButtons = document.querySelectorAll('[data-theme-option]');
+
+function applyTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    themeButtons.forEach((button) => {
+        const active = button.dataset.themeOption === theme;
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-pressed', String(active));
+    });
+}
+
+themeButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+        storage.set('portfolioTheme', button.dataset.themeOption);
+        applyTheme(button.dataset.themeOption);
+    });
+});
+
+applyTheme(storage.get('portfolioTheme') === 'dark' ? 'dark' : 'light');
