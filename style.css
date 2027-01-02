@@ -1158,3 +1158,18 @@ html[data-theme="dark"] .project-tags span { color: var(--text); background: var
     .logo-box { height: 46px; padding: 4px 6px; }
     .item-row picture img { width: 84px; height: 84px; }
 }
+
+/* Logos without frame: the image defines the box */
+.logo-box { height: auto; padding: 0; border: 0; background: none; }
+.logo-box img { height: auto; background: #fff; border-radius: 10px; }
+
+.overview-copy p { color: var(--text-muted); }
+.overview-copy p + p { margin-top: 14px; }
+
+@media (min-width: 1025px) {
+    .about-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 560px) {
+    .logo-box { height: auto; padding: 0; }
+}
